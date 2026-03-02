@@ -1,0 +1,12 @@
+{
+  "name": "lol-unfriend-all",
+  "version": "1.0.0",
+  "description": "Delete your entire League of Legends friend list via the LCU API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["league-of-legends", "lcu", "friends"],
+  "license": "MIT",
+  "dependencies": {}
+}
